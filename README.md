@@ -241,13 +241,14 @@
 * **Day 232** → Stone Removal Game
 * **Day 233** → Maximum Number of Items From Sale I
 * **Day 234** → Maximum Number of Items From Sale II
+* **Day 235** → Process Restricted Friend Requests
 
 
 ---
 
 ### 🔥 Streak
 
-`234 Days`
+`235 Days`
 
 ---
 
