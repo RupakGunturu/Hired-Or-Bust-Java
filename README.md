@@ -242,13 +242,14 @@
 * **Day 233** → Maximum Number of Items From Sale I
 * **Day 234** → Maximum Number of Items From Sale II
 * **Day 235** → Process Restricted Friend Requests
+* **Day 236** → Apply Discount Every n Orders
 
 
 ---
 
 ### 🔥 Streak
 
-`235 Days`
+`236 Days`
 
 ---
 
