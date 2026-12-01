@@ -243,13 +243,14 @@
 * **Day 234** → Maximum Number of Items From Sale II
 * **Day 235** → Process Restricted Friend Requests
 * **Day 236** → Apply Discount Every n Orders
+* **Day 237** → Ugly Number III
 
 
 ---
 
 ### 🔥 Streak
 
-`236 Days`
+`237 Days`
 
 ---
 
