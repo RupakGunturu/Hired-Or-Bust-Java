@@ -244,13 +244,14 @@
 * **Day 235** → Process Restricted Friend Requests
 * **Day 236** → Apply Discount Every n Orders
 * **Day 237** → Ugly Number III
+* **Day 238** → Smallest String With Swaps
 
 
 ---
 
 ### 🔥 Streak
 
-`237 Days`
+`238 Days`
 
 ---
 
