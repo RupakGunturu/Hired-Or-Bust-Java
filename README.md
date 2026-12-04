@@ -246,13 +246,14 @@
 * **Day 237** → Ugly Number III
 * **Day 238** → Smallest String With Swaps
 * **Day 239** → Sort Items by Groups Respecting Dependencies
+* **Day 240** → First Matching Character From Both Ends
 
 
 ---
 
 ### 🔥 Streak
 
-`239 Days`
+`240 Days`
 
 ---
 
