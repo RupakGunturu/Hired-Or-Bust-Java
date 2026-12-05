@@ -247,13 +247,14 @@
 * **Day 238** → Smallest String With Swaps
 * **Day 239** → Sort Items by Groups Respecting Dependencies
 * **Day 240** → First Matching Character From Both Ends
+* **Day 241** → Resulting String After Adjacent Removals
 
 
 ---
 
 ### 🔥 Streak
 
-`240 Days`
+`241 Days`
 
 ---
 
