@@ -248,13 +248,14 @@
 * **Day 239** → Sort Items by Groups Respecting Dependencies
 * **Day 240** → First Matching Character From Both Ends
 * **Day 241** → Resulting String After Adjacent Removals
+* **Day 242** → Valid Arrangement of Pairs
 
 
 ---
 
 ### 🔥 Streak
 
-`241 Days`
+`242 Days`
 
 ---
 
