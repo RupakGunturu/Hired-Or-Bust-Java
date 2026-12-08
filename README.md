@@ -250,13 +250,14 @@
 * **Day 241** → Resulting String After Adjacent Removals
 * **Day 242** → Valid Arrangement of Pairs
 * **Day 243** → Minimum Number of Food Buckets to Feed the Hamsters
+* **Day 244** → Minimum Average Difference
 
 
 ---
 
 ### 🔥 Streak
 
-`243 Days`
+`244 Days`
 
 ---
 
