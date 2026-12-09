@@ -251,13 +251,14 @@
 * **Day 242** → Valid Arrangement of Pairs
 * **Day 243** → Minimum Number of Food Buckets to Feed the Hamsters
 * **Day 244** → Minimum Average Difference
+* **Day 245** → Match Substring After Replacement
 
 
 ---
 
 ### 🔥 Streak
 
-`244 Days`
+`245 Days`
 
 ---
 
