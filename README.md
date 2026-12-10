@@ -252,13 +252,14 @@
 * **Day 243** → Minimum Number of Food Buckets to Feed the Hamsters
 * **Day 244** → Minimum Average Difference
 * **Day 245** → Match Substring After Replacement
+* **Day 246** → Replace Elements in an Array
 
 
 ---
 
 ### 🔥 Streak
 
-`245 Days`
+`246 Days`
 
 ---
 
