@@ -253,13 +253,14 @@
 * **Day 244** → Minimum Average Difference
 * **Day 245** → Match Substring After Replacement
 * **Day 246** → Replace Elements in an Array
+* **Day 247** → Subsequence After One Replacement
 
 
 ---
 
 ### 🔥 Streak
 
-`246 Days`
+`247 Days`
 
 ---
 
