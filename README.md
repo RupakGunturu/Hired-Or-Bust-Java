@@ -254,13 +254,15 @@
 * **Day 245** → Match Substring After Replacement
 * **Day 246** → Replace Elements in an Array
 * **Day 247** → Subsequence After One Replacement
+* **Day 248** → Maximum Product of Three Elements After One Replacement
+
 
 
 ---
 
 ### 🔥 Streak
 
-`247 Days`
+`248 Days`
 
 ---
 
