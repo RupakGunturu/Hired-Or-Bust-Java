@@ -255,14 +255,14 @@
 * **Day 246** → Replace Elements in an Array
 * **Day 247** → Subsequence After One Replacement
 * **Day 248** → Maximum Product of Three Elements After One Replacement
-
+* **Day 249** → Replace All Digits with Characters
 
 
 ---
 
 ### 🔥 Streak
 
-`248 Days`
+`249 Days`
 
 ---
 
