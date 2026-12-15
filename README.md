@@ -257,13 +257,14 @@
 * **Day 248** → Maximum Product of Three Elements After One Replacement
 * **Day 249** → Replace All Digits with Characters
 * **Day 250** → Count Fertile Pyramids in a Land
+* **Day 251** → Find All Groups of Farmland
 
 
 ---
 
 ### 🔥 Streak
 
-`250 Days`
+`251 Days`
 
 ---
 
