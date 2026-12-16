@@ -258,13 +258,13 @@
 * **Day 249** → Replace All Digits with Characters
 * **Day 250** → Count Fertile Pyramids in a Land
 * **Day 251** → Find All Groups of Farmland
-
+* **Day 252** → Longest Non-Decreasing Subarray After Replacing at Most One Element
 
 ---
 
 ### 🔥 Streak
 
-`251 Days`
+`252 Days`
 
 ---
 
