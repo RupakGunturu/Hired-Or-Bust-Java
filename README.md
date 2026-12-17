@@ -259,12 +259,13 @@
 * **Day 250** → Count Fertile Pyramids in a Land
 * **Day 251** → Find All Groups of Farmland
 * **Day 252** → Longest Non-Decreasing Subarray After Replacing at Most One Element
+* **Day 253** → Longest Arithmetic Sequence After Changing At Most One Element
 
 ---
 
 ### 🔥 Streak
 
-`252 Days`
+`253 Days`
 
 ---
 
