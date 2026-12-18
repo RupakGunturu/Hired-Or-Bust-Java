@@ -260,12 +260,13 @@
 * **Day 251** → Find All Groups of Farmland
 * **Day 252** → Longest Non-Decreasing Subarray After Replacing at Most One Element
 * **Day 253** → Longest Arithmetic Sequence After Changing At Most One Element
+* **Day 254** → Minimum Cost to Divide Array Into Subarrays
 
 ---
 
 ### 🔥 Streak
 
-`253 Days`
+`254 Days`
 
 ---
 
