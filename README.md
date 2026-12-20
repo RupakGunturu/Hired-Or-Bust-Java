@@ -262,12 +262,13 @@
 * **Day 253** → Longest Arithmetic Sequence After Changing At Most One Element
 * **Day 254** → Minimum Cost to Divide Array Into Subarrays
 * **Day 255** → Check If String Is a Prefix of Array
+* **Day 256** → Sum of Subarray Ranges
 
 ---
 
 ### 🔥 Streak
 
-`255 Days`
+`256 Days`
 
 ---
 
