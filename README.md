@@ -264,12 +264,13 @@
 * **Day 255** → Check If String Is a Prefix of Array
 * **Day 256** → Sum of Subarray Ranges
 * **Day 257** → Check if an Original String Exists Given Two Encoded Strings
+* **Day 258** → Minimum Deletions for At Most K Distinct Characters
 
 ---
 
 ### 🔥 Streak
 
-`257 Days`
+`258 Days`
 
 ---
 
