@@ -265,12 +265,13 @@
 * **Day 256** → Sum of Subarray Ranges
 * **Day 257** → Check if an Original String Exists Given Two Encoded Strings
 * **Day 258** → Minimum Deletions for At Most K Distinct Characters
+* **Day 259** → Total Appeal of A String
 
 ---
 
 ### 🔥 Streak
 
-`258 Days`
+`259 Days`
 
 ---
 
