@@ -266,12 +266,13 @@
 * **Day 257** → Check if an Original String Exists Given Two Encoded Strings
 * **Day 258** → Minimum Deletions for At Most K Distinct Characters
 * **Day 259** → Total Appeal of A String
+* **Day 260** → Bulb Switcher
 
 ---
 
 ### 🔥 Streak
 
-`259 Days`
+`260 Days`
 
 ---
 
