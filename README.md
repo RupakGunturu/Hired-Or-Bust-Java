@@ -267,12 +267,14 @@
 * **Day 258** → Minimum Deletions for At Most K Distinct Characters
 * **Day 259** → Total Appeal of A String
 * **Day 260** → Bulb Switcher
+* **Day 261** → Bulb Switcher II
+
 
 ---
 
 ### 🔥 Streak
 
-`260 Days`
+`261 Days`
 
 ---
 
