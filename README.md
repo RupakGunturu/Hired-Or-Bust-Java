@@ -268,13 +268,14 @@
 * **Day 259** → Total Appeal of A String
 * **Day 260** → Bulb Switcher
 * **Day 261** → Bulb Switcher II
+* **Day 262** → Toggle Light Bulbs
 
 
 ---
 
 ### 🔥 Streak
 
-`261 Days`
+`262 Days`
 
 ---
 
