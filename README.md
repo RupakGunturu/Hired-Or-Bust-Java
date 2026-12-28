@@ -270,13 +270,14 @@
 * **Day 261** → Bulb Switcher II
 * **Day 262** → Toggle Light Bulbs
 * **Day 263** → Traffic Signal Color
+* **Day 264** → Minimum Lights to Illuminate a Road
 
 
 ---
 
 ### 🔥 Streak
 
-`263 Days`
+`264 Days`
 
 ---
 
