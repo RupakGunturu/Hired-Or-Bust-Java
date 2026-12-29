@@ -271,13 +271,14 @@
 * **Day 262** → Toggle Light Bulbs
 * **Day 263** → Traffic Signal Color
 * **Day 264** → Minimum Lights to Illuminate a Road
+* **Day 265** → Maximum Profit from Valid Topological Order in DAG
 
 
 ---
 
 ### 🔥 Streak
 
-`264 Days`
+`265 Days`
 
 ---
 
