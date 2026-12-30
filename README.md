@@ -272,13 +272,14 @@
 * **Day 263** → Traffic Signal Color
 * **Day 264** → Minimum Lights to Illuminate a Road
 * **Day 265** → Maximum Profit from Valid Topological Order in DAG
+* **Day 266** → Kth Distinct String in an Array
 
 
 ---
 
 ### 🔥 Streak
 
-`265 Days`
+`266 Days`
 
 ---
 
