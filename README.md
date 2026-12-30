@@ -1,3 +1,21 @@
+# Hired or Bust — Java
+
+A daily Java and data structures and algorithms learning journey focused on programming fundamentals, problem-solving and interview preparation.
+
+## Learning areas
+
+- Java console programs and arithmetic exercises.
+- Strings, arrays, number sequences and geometry.
+- Data structures, algorithms and coding challenge practice.
+
+## Tech stack
+
+Java · IntelliJ IDEA
+
+The source contains independent educational exercises; the daily log records coding challenge practice and progress.
+
+---
+
 ## 🚀 Daily Coding Log
 
 > Consistency > Motivation
