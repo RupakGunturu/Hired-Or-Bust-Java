@@ -2,20 +2,6 @@
 
 A daily Java and data structures and algorithms learning journey focused on programming fundamentals, problem-solving and interview preparation.
 
-## Learning areas
-
-- Java console programs and arithmetic exercises.
-- Strings, arrays, number sequences and geometry.
-- Data structures, algorithms and coding challenge practice.
-
-## Tech stack
-
-Java · IntelliJ IDEA
-
-The source contains independent educational exercises; the daily log records coding challenge practice and progress.
-
----
-
 ## 🚀 Daily Coding Log
 
 > Consistency > Motivation
@@ -291,13 +277,14 @@ The source contains independent educational exercises; the daily log records cod
 * **Day 264** → Minimum Lights to Illuminate a Road
 * **Day 265** → Maximum Profit from Valid Topological Order in DAG
 * **Day 266** → Kth Distinct String in an Array
+* **Day 267** → Find Center of Star Graph
 
 
 ---
 
 ### 🔥 Streak
 
-`266 Days`
+`267 Days`
 
 ---
 
