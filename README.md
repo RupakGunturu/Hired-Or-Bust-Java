@@ -278,13 +278,14 @@ A daily Java and data structures and algorithms learning journey focused on prog
 * **Day 265** → Maximum Profit from Valid Topological Order in DAG
 * **Day 266** → Kth Distinct String in an Array
 * **Day 267** → Find Center of Star Graph
+* **Day 268** → First Bad Version
 
 
 ---
 
 ### 🔥 Streak
 
-`267 Days`
+`268 Days`
 
 ---
 
