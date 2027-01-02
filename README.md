@@ -279,13 +279,14 @@ A daily Java and data structures and algorithms learning journey focused on prog
 * **Day 266** → Kth Distinct String in an Array
 * **Day 267** → Find Center of Star Graph
 * **Day 268** → First Bad Version
+* **Day 269** → Second Largest Digit in a String
 
 
 ---
 
 ### 🔥 Streak
 
-`268 Days`
+`269 Days`
 
 ---
 
